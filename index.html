@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600&family=Jersey+10&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 
@@ -159,12 +159,113 @@
 
   <section class="band lvl" id="projects" data-name="Projects">
     <div class="lvl-head"><span class="lvl-no">Level 5</span><h2>Projects</h2></div>
-    <p class="lede">Placeholder slots: each locked door is waiting for a real project.</p>
-    <div class="doors">
-      <article class="door"><div class="lock" aria-hidden="true"></div><h3>Locked level</h3><p>Project title, a screenshot and what I did on it go here.</p></article>
-      <article class="door"><div class="lock" aria-hidden="true"></div><h3>Locked level</h3><p>Project title, a screenshot and what I did on it go here.</p></article>
-      <article class="door"><div class="lock" aria-hidden="true"></div><h3>Locked level</h3><p>Project title, a screenshot and what I did on it go here.</p></article>
-      <article class="door"><div class="lock" aria-hidden="true"></div><h3>Locked level</h3><p>Project title, a screenshot and what I did on it go here.</p></article>
+    <p class="lede">Project titles and write-ups are still placeholders.</p>
+    <div class="groups">
+      <div class="group">
+        <h3>Final Prototype</h3>
+        <div class="doors">
+          <article class="door shot"><img src="images/pool-gameplay.png" width="1190" height="666" alt="Top-down pool table with six pockets, a blue and a red ball, and a Player 1 and Player 2 score bar" loading="lazy"><h4>Gameplay</h4><p>The controls grew from the simple aim-and-shoot of the earlier prototypes into a more advanced system. The further back the player drags the mouse, the more power goes into the shot, and a visual indicator shows the direction the player is going to go.</p></article>
+          <article class="door shot"><img src="images/pool-menu.png" width="1190" height="670" alt="Game menu with Maps and Players tabs, a colour picker for each player and a Play button" loading="lazy"><h4>Menu</h4><p>A menu that adds map selection, so players can choose which level to play on, alongside player customisation that lets each player pick their own colour.</p></article>
+        </div>
+      </div>
+      <div class="group">
+        <h3>Earlier designs</h3>
+        <div class="doors">
+          <article class="door shot sheet">
+            <div class="sheet-top">
+              <figure>
+                <img src="images/early-level.png" width="539" height="297" alt="Top-down level in the editor: white walls on a dark grid, red laser barriers, a green door, a green dot in the top right and the white player circle in the bottom left" loading="lazy">
+                <figcaption>The player spawns in the bottom left and must reach the green dot in the top right. One of the lasers moves up and down.</figcaption>
+              </figure>
+              <div>
+                <h4>Alternate gameplay testing</h4>
+                <p class="role">Prototype 1: Lasers, 12 October 2026</p>
+                <h5>Design question</h5>
+                <p>Can using the mouse to move the player lead to interesting and fun gameplay?</p>
+                <h5>Success criteria</h5>
+                <p>Playtesters find the prototype challenging but also fun.</p>
+                <h5>What I built</h5>
+                <p>A top-down stealth game where the character always follows the mouse cursor. The movement code converts the mouse's screen position into a world position and keeps moving the player towards it.</p>
+                <p>In version 1, holding the mouse over the player's sprite slowed them down. Version 2 made the level reset when the mouse overlapped the player, just like touching a laser, to make the game more fast-paced.</p>
+              </div>
+            </div>
+            <div class="sheet-row">
+              <div>
+                <h5>Playtest</h5>
+                <p>Version 1: get the circle to the green dot to unlock the green door, then reach the area past the door.</p>
+                <p>Version 2: the same, but without letting the circle touch the mouse pointer.</p>
+                <blockquote>Version 1 felt like a complete mechanic, but version 2 brought more intensity and gameplay. With several elements unfinished, it was hard to tell how fun it is yet.<cite>Playtester feedback, summarised</cite></blockquote>
+                <p>Observed: the tester found they could turn around in the small hallway before the key, which defeated the point of the moving laser.</p>
+              </div>
+              <div>
+                <h5>Key findings</h5>
+                <ul class="ticks">
+                  <li>Version 2 has more gameplay potential, but the other features need polish before it's more fun to play</li>
+                  <li>The player could move the mouse outside the editor window to turn 180° without any real danger</li>
+                  <li>I expected the moving laser to catch players out when they turned around in the side cubby, but they turned in the main hallway without any challenge</li>
+                </ul>
+              </div>
+              <div>
+                <h5>What changed</h5>
+                <ul class="ticks">
+                  <li><b>Problem:</b> I didn't know which version would work better, but more players enjoyed the faster pace of version 2. <b>Change:</b> made version 2 the full version, because all playtesters found it more enjoyable.</li>
+                  <li><b>Problem:</b> I had to explain the controls and gameplay to testers. <b>Change:</b> a menu explaining the controls is possible but not essential, so I'm spending that time on changes with more impact on the gameplay.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="sheet-row two">
+              <div><h5>What I learned</h5><p>The game is more fun when the player is always moving at speed, rather than moving slowly by letting the sprite overlap the mouse pointer.</p></div>
+              <div><h5>Next step</h5><p>Continue development, add more features and finalise some of the design decisions.</p></div>
+            </div>
+          </article>
+          <article class="door shot sheet">
+            <div class="sheet-top">
+              <figure>
+                <img src="images/early-test.png" width="539" height="329" alt="Simple blue room with a white border wall, one white wall section on the right and a small white ball with a black dot in the middle" loading="lazy">
+                <figcaption>The player spawns in the middle and has to reach the walled-off area on the right. The black dot shows which way the ball is facing.</figcaption>
+              </figure>
+              <div>
+                <h4>Early movement testing</h4>
+                <p class="role">Prototype 1: Golf, 28 September 2026</p>
+                <h5>Design question</h5>
+                <p>Can a top-down golf game with simple controls feel fluid?</p>
+                <h5>Success criteria</h5>
+                <p>The player can reach an area of the level that is blocked off by a wall.</p>
+                <h5>What I built</h5>
+                <p>A top-down, physics-based game where the player aims the ball and shoots it in the direction it's facing, with friction and bounces off walls.</p>
+              </div>
+            </div>
+            <div class="sheet-row">
+              <div>
+                <h5>Playtest</h5>
+                <p>Task: get the ball into the walled-off area of the map.</p>
+                <blockquote>“The movement of the golf ball was precise and fluid. It did not feel janky and cluttery. Despite not having an endpoint, this function is promising for fun, fluid gameplay. The controls were clear and easy to understand, especially cause of the black dot which helped know which direction the golf ball was going.”<cite>Playtester</cite></blockquote>
+                <p>Observed: with no definite goal, the tester started trying to land the ball in the corners of the map.</p>
+              </div>
+              <div>
+                <h5>Key findings</h5>
+                <ul class="ticks">
+                  <li>Controls felt slow</li>
+                  <li>It would be nice to control the power of the shot</li>
+                  <li>The physics felt smooth, both bounce and friction</li>
+                </ul>
+              </div>
+              <div>
+                <h5>What changed</h5>
+                <ul class="ticks">
+                  <li><b>Problem:</b> mashing the space bar let the player slowly reverse backwards. <b>Fix:</b> an extra if statement so the player can only move while stationary, which stops them chaining movement to reach huge speeds.</li>
+                  <li><b>Problem:</b> friction didn't work. <b>Fix:</b> added a Friction Joint 2D component, so the ball now slows down naturally over time, not only when it bounces.</li>
+                  <li><b>Problem:</b> bouncing didn't work. <b>Fix:</b> added a friction material to the Rigidbody, which was much easier than calculating bounces with my own maths.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="sheet-row two">
+              <div><h5>What I learned</h5><p>The physics already feels good. It needs more features, but the core gameplay works.</p></div>
+              <div><h5>Next step</h5><p>Continue this prototype, as I think it has a lot of potential.</p></div>
+            </div>
+          </article>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -225,6 +326,6 @@
   <button class="snd" id="snd" type="button" aria-pressed="false">Sound off</button>
 </div>
 
-<script src="script.js"></script>
+<script src="script.js?v=2"></script>
 </body>
 </html>
